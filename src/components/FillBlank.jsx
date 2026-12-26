@@ -37,7 +37,7 @@ ${baseCSS}
 .info-row { font-size: 10pt; margin-bottom: 2mm; }
 .columns { display: flex; gap: 2mm; }
 .columns .col { flex: 1; }
-th, td { font-size: 9pt; line-height: 1.25; padding: 0.4mm 2mm; }
+th, td { font-size: 9pt; line-height: 1.25; padding: 0.3mm 2mm; }
 .col-chn      { width: 26mm; }
 .col-chn-long { width: 26mm; white-space: normal; font-size: 7.5pt; line-height: 1.2; }
 `;
@@ -222,7 +222,7 @@ export default function FillBlank({ words, setName }) {
   const is1 = layout === 'one';
   const fontSize = is1 ? '9pt' : '13pt';
   const longFontSize = is1 ? '7.5pt' : '10pt';
-  const pad = is1 ? '0.4mm 2mm' : '1mm 3mm';
+  const pad = is1 ? '0.3mm 2mm' : '1mm 3mm';
   const lh = is1 ? 1.25 : 1.3;
   const chnW = is1 ? '26mm' : '36mm';
   const numW = is1 ? '6mm' : '8mm';
