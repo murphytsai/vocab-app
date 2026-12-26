@@ -1,9 +1,17 @@
 import React, { useState } from 'react';
 
+const FONT_LINK = '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Iansui&display=swap">';
+
+/* Load the Iansui subsets this text needs; never block output if the font is unavailable. */
+const loadSheetFont = (doc, text) => Promise.race([
+  doc.fonts.load('16px Iansui', text).catch(() => {}),
+  new Promise(resolve => setTimeout(resolve, 5000)),
+]);
+
 /* ---- shared style fragments ---- */
 const baseCSS = `
 * { box-sizing: border-box; margin: 0; padding: 0; }
-body { font-family: 'Noto Sans CJK TC', 'PingFang TC', sans-serif; }
+body { font-family: 'Iansui', 'Noto Sans CJK TC', 'PingFang TC', sans-serif; }
 .sheet-header { text-align: center; }
 .info-row {
   display: flex; justify-content: center; gap: 10mm;
@@ -74,6 +82,7 @@ function buildOnePageHTML(words, setName, css) {
   return `<!DOCTYPE html>
 <html lang="zh-TW"><head><meta charset="UTF-8">
 <title>${setName || 'WordBank'} - 填空練習</title>
+${FONT_LINK}
 <style>${css || ONE_PAGE_CSS}</style></head>
 <body><div class="sheet">
   ${renderHeader(setName)}
@@ -111,6 +120,7 @@ function buildTwoPageHTML(words, setName, css) {
   return `<!DOCTYPE html>
 <html lang="zh-TW"><head><meta charset="UTF-8">
 <title>${setName || 'WordBank'} - 填空練習</title>
+${FONT_LINK}
 <style>${css || TWO_PAGE_CSS}</style></head>
 <body>
 <div class="sheet">
@@ -134,8 +144,11 @@ export default function FillBlank({ words, setName }) {
     const html = buildHTML(words, setName);
     const win = window.open('', '_blank');
     win.document.write(html);
+    win.addEventListener('load', async () => {
+      await loadSheetFont(win.document, win.document.body.innerText);
+      win.print();
+    });
     win.document.close();
-    setTimeout(() => win.print(), 300);
   };
 
   const handleExportHTML = () => {
@@ -167,6 +180,7 @@ export default function FillBlank({ words, setName }) {
       if (style) wrapper.appendChild(style.cloneNode(true));
       wrapper.innerHTML += body.innerHTML;
       document.body.appendChild(wrapper);
+      await loadSheetFont(document, wrapper.innerText);
 
       const pageCount = layout === 'one' ? 1 : 2;
       const margin = layout === 'one' ? 5 : 8;
