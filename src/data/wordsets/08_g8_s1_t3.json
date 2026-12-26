@@ -1,0 +1,505 @@
+{
+  "title": "八年級第一學期第三次單字競賽",
+  "words": [
+    {
+      "id": 1,
+      "english": "metro",
+      "chinese": "n. 捷運"
+    },
+    {
+      "id": 2,
+      "english": "lost",
+      "chinese": "adj. 迷路的；迷惘的"
+    },
+    {
+      "id": 3,
+      "english": "map",
+      "chinese": "n. 地圖"
+    },
+    {
+      "id": 4,
+      "english": "ask",
+      "chinese": "v. 請求；詢問"
+    },
+    {
+      "id": 5,
+      "english": "Excuse me.",
+      "chinese": "（對不起）請問…。"
+    },
+    {
+      "id": 6,
+      "english": "straight",
+      "chinese": "adv.;adj. 直地；直的"
+    },
+    {
+      "id": 7,
+      "english": "turn left",
+      "chinese": "向左轉"
+    },
+    {
+      "id": 8,
+      "english": "along",
+      "chinese": "prep. 沿著"
+    },
+    {
+      "id": 9,
+      "english": "block",
+      "chinese": "n. 街區"
+    },
+    {
+      "id": 10,
+      "english": "corner",
+      "chinese": "n. 轉角；角落"
+    },
+    {
+      "id": 11,
+      "english": "across from",
+      "chinese": "在…的對面"
+    },
+    {
+      "id": 12,
+      "english": "supermarket",
+      "chinese": "n. 超市"
+    },
+    {
+      "id": 13,
+      "english": "ground",
+      "chinese": "n. 地面"
+    },
+    {
+      "id": 14,
+      "english": "on foot",
+      "chinese": "步行"
+    },
+    {
+      "id": 15,
+      "english": "take",
+      "chinese": "v. 搭乘（交通工具）"
+    },
+    {
+      "id": 16,
+      "english": "get off",
+      "chinese": "下（車、飛機等）"
+    },
+    {
+      "id": 17,
+      "english": "get",
+      "chinese": "v. 到達"
+    },
+    {
+      "id": 18,
+      "english": "ship",
+      "chinese": "n.;v. 輪船；運輸"
+    },
+    {
+      "id": 19,
+      "english": "taxi",
+      "chinese": "n. 計程車"
+    },
+    {
+      "id": 20,
+      "english": "bike",
+      "chinese": "n. 單車 (=bicycle)"
+    },
+    {
+      "id": 21,
+      "english": "motorcycle",
+      "chinese": "n. 機車；摩托車"
+    },
+    {
+      "id": 22,
+      "english": "scooter",
+      "chinese": "n. 機車"
+    },
+    {
+      "id": 23,
+      "english": "bank",
+      "chinese": "n. 銀行；河岸"
+    },
+    {
+      "id": 24,
+      "english": "fire station",
+      "chinese": "n. 消防局"
+    },
+    {
+      "id": 25,
+      "english": "toy",
+      "chinese": "n. 玩具"
+    },
+    {
+      "id": 26,
+      "english": "post office",
+      "chinese": "n. 郵局"
+    },
+    {
+      "id": 27,
+      "english": "hospital",
+      "chinese": "n. 醫院"
+    },
+    {
+      "id": 28,
+      "english": "pool",
+      "chinese": "n. 水池"
+    },
+    {
+      "id": 29,
+      "english": "go jogging",
+      "chinese": "慢跑"
+    },
+    {
+      "id": 30,
+      "english": "go sailing",
+      "chinese": "玩帆船；航行"
+    },
+    {
+      "id": 31,
+      "english": "go surfing",
+      "chinese": "衝浪"
+    },
+    {
+      "id": 32,
+      "english": "go biking",
+      "chinese": "騎單車"
+    },
+    {
+      "id": 33,
+      "english": "go shopping",
+      "chinese": "購物"
+    },
+    {
+      "id": 34,
+      "english": "go sightseeing",
+      "chinese": "觀光；遊覽"
+    },
+    {
+      "id": 35,
+      "english": "fly",
+      "chinese": "v. 飛行；駕駛"
+    },
+    {
+      "id": 36,
+      "english": "bus stop",
+      "chinese": "n. 公車站"
+    },
+    {
+      "id": 37,
+      "english": "hit",
+      "chinese": "v.;n. 碰撞；打擊"
+    },
+    {
+      "id": 38,
+      "english": "sound",
+      "chinese": "n.;v. 聲音；聽起來"
+    },
+    {
+      "id": 39,
+      "english": "bell",
+      "chinese": "n. 鐘；鈴"
+    },
+    {
+      "id": 40,
+      "english": "experience",
+      "chinese": "n.;v. 經歷；經驗"
+    },
+    {
+      "id": 41,
+      "english": "wonderful",
+      "chinese": "adj. 美好的"
+    },
+    {
+      "id": 42,
+      "english": "around",
+      "chinese": "adv. 大約"
+    },
+    {
+      "id": 43,
+      "english": "ugly",
+      "chinese": "adj. 醜的"
+    },
+    {
+      "id": 44,
+      "english": "sweater",
+      "chinese": "n. 毛衣"
+    },
+    {
+      "id": 45,
+      "english": "funny",
+      "chinese": "adj. 滑稽的；奇怪的"
+    },
+    {
+      "id": 46,
+      "english": "cost",
+      "chinese": "v.;n. 價錢為；花費"
+    },
+    {
+      "id": 47,
+      "english": "price",
+      "chinese": "n. 價格"
+    },
+    {
+      "id": 48,
+      "english": "spend",
+      "chinese": "v. 花費（時間、金錢）"
+    },
+    {
+      "id": 49,
+      "english": "expensive",
+      "chinese": "adj. 昂貴的"
+    },
+    {
+      "id": 50,
+      "english": "on sale",
+      "chinese": "特價中"
+    },
+    {
+      "id": 51,
+      "english": "pair",
+      "chinese": "n. (一)雙；(一)對"
+    },
+    {
+      "id": 52,
+      "english": "total",
+      "chinese": "n.;adj. 總計(的)；全部(的)"
+    },
+    {
+      "id": 53,
+      "english": "pay",
+      "chinese": "v.;n. 付費；工資"
+    },
+    {
+      "id": 54,
+      "english": "thousand",
+      "chinese": "n. 千"
+    },
+    {
+      "id": 55,
+      "english": "high",
+      "chinese": "adj. 高的"
+    },
+    {
+      "id": 56,
+      "english": "change",
+      "chinese": "n. 找零"
+    },
+    {
+      "id": 57,
+      "english": "take",
+      "chinese": "v. 花費（時間）"
+    },
+    {
+      "id": 58,
+      "english": "dress",
+      "chinese": "v.;n. 打扮；洋裝"
+    },
+    {
+      "id": 59,
+      "english": "cap",
+      "chinese": "n.（前有遮簷的）帽子"
+    },
+    {
+      "id": 60,
+      "english": "shirt",
+      "chinese": "n. 襯衫"
+    },
+    {
+      "id": 61,
+      "english": "belt",
+      "chinese": "n. 腰帶"
+    },
+    {
+      "id": 62,
+      "english": "jeans",
+      "chinese": "n. 牛仔褲"
+    },
+    {
+      "id": 63,
+      "english": "sock",
+      "chinese": "n. 襪子"
+    },
+    {
+      "id": 64,
+      "english": "tie",
+      "chinese": "n.;v. 領帶；打結繫上"
+    },
+    {
+      "id": 65,
+      "english": "pants",
+      "chinese": "n. 長褲"
+    },
+    {
+      "id": 66,
+      "english": "shoe",
+      "chinese": "n. 鞋"
+    },
+    {
+      "id": 67,
+      "english": "T-shirt",
+      "chinese": "n. T恤"
+    },
+    {
+      "id": 68,
+      "english": "shorts",
+      "chinese": "n. 短褲"
+    },
+    {
+      "id": 69,
+      "english": "hat",
+      "chinese": "n. 帽子"
+    },
+    {
+      "id": 70,
+      "english": "coat",
+      "chinese": "n. 外套"
+    },
+    {
+      "id": 71,
+      "english": "skirt",
+      "chinese": "n. 裙子"
+    },
+    {
+      "id": 72,
+      "english": "glasses",
+      "chinese": "n. 眼鏡"
+    },
+    {
+      "id": 73,
+      "english": "ring",
+      "chinese": "n. 戒指；環（狀物） v. 敲響(鐘或鈴)"
+    },
+    {
+      "id": 74,
+      "english": "take off",
+      "chinese": "脫下"
+    },
+    {
+      "id": 75,
+      "english": "fast",
+      "chinese": "adj.;adv. 快的；快地"
+    },
+    {
+      "id": 76,
+      "english": "low",
+      "chinese": "adj. 低的"
+    },
+    {
+      "id": 77,
+      "english": "cheap",
+      "chinese": "adj. 便宜的；廉價的"
+    },
+    {
+      "id": 78,
+      "english": "most",
+      "chinese": "adj. 大部分的"
+    },
+    {
+      "id": 79,
+      "english": "hurt",
+      "chinese": "v. 傷害；(使)感到疼痛"
+    },
+    {
+      "id": 80,
+      "english": "come off",
+      "chinese": "從…脫落"
+    },
+    {
+      "id": 81,
+      "english": "second",
+      "chinese": "n.;adj. 秒；第二的"
+    },
+    {
+      "id": 82,
+      "english": "join",
+      "chinese": "v. 連接；接合；參加"
+    },
+    {
+      "id": 83,
+      "english": "invite",
+      "chinese": "v. 邀請"
+    },
+    {
+      "id": 84,
+      "english": "win",
+      "chinese": "v. 贏；獲勝"
+    },
+    {
+      "id": 85,
+      "english": "sail",
+      "chinese": "v. 駕駛 (船)"
+    },
+    {
+      "id": 86,
+      "english": "reach",
+      "chinese": "v. 抵達"
+    },
+    {
+      "id": 87,
+      "english": "step",
+      "chinese": "n. (一) 步"
+    },
+    {
+      "id": 88,
+      "english": "collect",
+      "chinese": "v. 收集"
+    },
+    {
+      "id": 89,
+      "english": "level",
+      "chinese": "n. 等級"
+    },
+    {
+      "id": 90,
+      "english": "rush",
+      "chinese": "v. 催促；匆忙地做"
+    },
+    {
+      "id": 91,
+      "english": "agree",
+      "chinese": "v. 同意；認同"
+    },
+    {
+      "id": 92,
+      "english": "share",
+      "chinese": "v. 分享"
+    },
+    {
+      "id": 93,
+      "english": "smile",
+      "chinese": "n.;v. 微笑"
+    },
+    {
+      "id": 94,
+      "english": "shadow",
+      "chinese": "n. 影子"
+    },
+    {
+      "id": 95,
+      "english": "dust",
+      "chinese": "n. 粉末"
+    },
+    {
+      "id": 96,
+      "english": "rescue",
+      "chinese": "v. 救援；救出"
+    },
+    {
+      "id": 97,
+      "english": "path",
+      "chinese": "n. 路線"
+    },
+    {
+      "id": 98,
+      "english": "challenge",
+      "chinese": "n. 挑戰"
+    },
+    {
+      "id": 99,
+      "english": "feeling",
+      "chinese": "n. 感覺；感受"
+    },
+    {
+      "id": 100,
+      "english": "local",
+      "chinese": "n.;adj. 當地人；當地的"
+    }
+  ]
+}
