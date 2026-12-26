@@ -7,3 +7,4 @@ dist/
 *.traineddata
 # Original scanned vocab sheets contain school name and student names — keep local only
 scanned/
+.gstack/
